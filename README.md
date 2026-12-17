@@ -29,16 +29,3 @@ An interactive Power BI report designed to monitor sales performance, profitabil
 - **Regional & Time Trends:** Includes a US state-level map across Central, East, South, and West regions, monthly/yearly sales and profit comparisons (2019–2020), and a daily/order-date sales trend view (`Sum of Sales by Order Date`).
 
 ---
-
-## Repository Structure
-
-```text
-superstore-sales-powerbi/
-├── README.md
-├── dashboard/
-│   └── superstore_sales.pbix
-├── data/
-│   └── superstore_sales_sample.csv
-└── images/
-    ├── dashboard_overview.png
-    └── sales_by_order_date.png
