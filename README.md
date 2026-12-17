@@ -1,6 +1,6 @@
 # 📊 Superstore Sales & Profitability Dashboard (Power BI)
 
-![Superstore Sales Dashboard Overview](Superstore sales Data USA.pdf)
+![Superstore Sales Dashboard Overview](Code_Generated_Image.png)
 
 🛠️ **Tools:** Power BI Desktop · Power Query · DAX · Map Visuals  
 📅 **Coverage:** 2019 – 2020 US Retail Sales Data
